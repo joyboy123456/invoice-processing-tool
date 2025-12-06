@@ -1,0 +1,14 @@
+[project]
+name = "invoice-ocr-pipeline"
+version = "0.1.0"
+description = "OCR pipeline with dummy and Deepseek providers"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.26.0",
+    "PyPDF2>=3.0.0",
+    "Pillow>=10.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0.0"]
+build-backend = "setuptools.build_meta"
